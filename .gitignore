@@ -1,0 +1,29 @@
+# Terraform state files — NEVER commit these
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# tfvars may contain sensitive values — keep local
+# (push terraform.tfvars.example instead with dummy values)
+# terraform.tfvars   # Uncomment this line in production repos
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
